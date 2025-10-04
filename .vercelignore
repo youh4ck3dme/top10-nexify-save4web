@@ -1,0 +1,16 @@
+# Vercel deployment
+.vercel
+
+# Environment variables
+.env*.local
+.env.production
+
+# Build output
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
